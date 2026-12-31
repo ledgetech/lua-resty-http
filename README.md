@@ -227,7 +227,7 @@ See [OpenResty docs](https://github.com/openresty/lua-nginx-module#tcpsocksetkee
 Configure an HTTP proxy to be used with this client instance. The `opts` table expects the following fields:
 
 * `http_proxy`: an URI to a proxy server to be used with HTTP requests
-* `http_proxy_authorization`: a default `Proxy-Authorization` header value to be used with `http_proxy`, e.g. `Basic ZGVtbzp0ZXN0`, which will be overriden if the `Proxy-Authorization` request header is present.
+* `http_proxy_authorization`: a default `Proxy-Authorization` header value to be used with `http_proxy`, e.g. `Basic ZGVtbzp0ZXN0`, which will be overridden if the `Proxy-Authorization` request header is present.
 * `https_proxy`: an URI to a proxy server to be used with HTTPS requests
 * `https_proxy_authorization`: as `http_proxy_authorization` but for use with `https_proxy` (since with HTTPS the authorisation is done when connecting, this one cannot be overridden by passing the `Proxy-Authorization` request header).
 * `no_proxy`: a comma separated list of hosts that should not be proxied.
@@ -413,7 +413,7 @@ local res, err = httpc:request({
 
 # Deprecated
 
-These features remain for backwards compatability, but may be removed in future releases.
+These features remain for backwards compatibility, but may be removed in future releases.
 
 ### TCP only connect
 
